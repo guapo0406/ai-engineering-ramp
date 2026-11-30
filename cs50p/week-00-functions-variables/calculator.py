@@ -9,6 +9,6 @@ def main():
     print(f"3. x squared is: {square(x):.0f}")
 
 def square(n):
-    return n*n
+    return n ** 2
 
 main()
