@@ -208,6 +208,11 @@ cython_debug/
 # Temporary file for partial code execution
 tempCodeRunnerFile.py
 
+# SSH keys
+.ssh/
+*.pub
+*id_ed25519*
+
 # Ruff stuff:
 .ruff_cache/
 
